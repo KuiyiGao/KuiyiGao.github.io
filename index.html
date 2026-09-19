@@ -139,6 +139,10 @@
   .skills dd p{margin-bottom:7px}
   .skills .tools{font-family:var(--mono);font-size:11px;color:var(--ink-3)}
   .no-figure{padding-left:0}
+  .research-item .entry{grid-template-columns:212px 1fr}
+  .research-item .caption{font-size:10.5px;color:var(--ink-3)}
+  .figure-link{font-size:12px;margin-top:7px}
+  @media(max-width:800px){.research-item .entry{grid-template-columns:1fr}}
   @media(max-width:800px){header.masthead{padding:56px 0 28px}.mast{grid-template-columns:1fr 84px;gap:20px}.photo{width:84px;height:84px}.name{font-size:32px}.role{font-size:11px}.intro{font-size:15px}.mast-copy .intro,.mast-copy .meta{grid-column:1/-1}.mast-copy{display:contents}.mast .name-block{grid-column:1;grid-row:1}.mast>div:last-child{grid-column:2;grid-row:1}.thumb{max-width:100%}.thumb img{height:auto;max-height:240px}.skills>div{grid-template-columns:1fr;gap:5px}ol.refs li{padding-left:27px}.wrap{padding:0 22px}nav{gap:10px 20px}.toggle{top:14px;right:22px}}
   @media(prefers-reduced-motion:reduce){*{transition:none!important}}
   @media print{:root{--ink:#15140F;--ink-2:#4A4638;--ink-3:#5E5949;--rule:#ccc;--rule-2:#bbb;--accent:#0F5060;--bg:#fff}.wrap{max-width:none}header.masthead{padding-top:20px}section{break-inside:avoid}nav{display:none}}
@@ -151,8 +155,8 @@
     <div class="mast-copy">
       <div class="name-block"><h1 class="name">Kuiyi Gao <span>(Cory)</span></h1>
       <p class="role">Undergraduate · UNC-Chapel Hill</p></div>
-      <p class="intro">I study multimodal safety and computer-use agents. At Tencent AI Lab and CUHK, I worked on image–text safety evaluation and multi-turn image editing. My current research looks at GUI agents under interface noise and runtime monitoring for third-party agent skills.</p>
-      <p class="intro">Before UNC, I studied at CUHK. I am applying to PhD programs for Fall 2027.</p>
+      <p class="intro">I work on safety evaluation for multimodal models and computer-use agents.</p>
+      <p class="intro">Before UNC, I studied at CUHK and worked with Tencent AI Lab. I am applying to PhD programs for Fall 2027.</p>
       <div class="meta"><a href="mailto:kuiyigao@unc.edu">kuiyigao@unc.edu</a><a href="https://scholar.google.com/citations?user=Yobg_TQAAAAJ">Scholar</a><a href="https://github.com/KuiyiGao">GitHub</a></div>
     </div>
     <div><img class="photo" src="photo.jpg" alt="Kuiyi Gao" width="116" height="116"></div>
@@ -164,26 +168,26 @@
   <div class="marg">Papers</div>
   <div><h2>Publications</h2><ol class="refs">
     <li><div class="entry">
-      <div><a class="thumb" href="figs/mmsafeaware-figure3.png" aria-label="View MMSafeAware Figure 3"><img src="figs/mmsafeaware-figure3.png" alt="Model accuracy on unsafe and benign image–text scenarios, from the paper's Figure 3."></a><p class="caption">Original Figure 3.</p></div>
+      <div><a class="thumb" href="research.html#mmsafeaware" aria-label="View MMSafeAware figures"><img src="figs/mmsafeaware-figure3.png" alt="Model accuracy on unsafe and benign image–text scenarios, from the paper's Figure 3."></a><p class="caption">Original Figure 3.</p></div>
       <div><h3 class="ptitle">Can't See the Forest for the Trees: Benchmarking Multimodal Safety Awareness for Multimodal LLMs</h3>
       <p class="authors">Wenxuan Wang, Xiaoyuan Liu, <span class="me">Kuiyi Gao</span>, Jen-tse Huang, Youliang Yuan, Pinjia He, Shuai Wang, Zhaopeng Tu</p>
-      <div><span class="venue">ACL 2025 · Main</span><span class="links"><a href="https://aclanthology.org/2025.acl-long.832/">paper</a><a href="https://github.com/Jarviswang94/MMSafetyAwareness">code &amp; data</a></span></div>
-      <p class="note">We evaluate whether models recognize unsafe intent across images and text without misclassifying benign inputs. I worked on the evaluation methodology, benchmark construction, and fine-tuning experiments.</p></div>
+      <div><span class="venue">ACL 2025 · Main</span><span class="links"><a href="https://aclanthology.org/2025.acl-long.832/">paper</a><a href="https://github.com/Jarviswang94/MMSafetyAwareness">code &amp; data</a><a href="research.html#mmsafeaware">figures</a></span></div>
+      <p class="note">We test whether models recognize unsafe intent across images and text without misclassifying benign inputs. I worked on the evaluation method, benchmark construction, and fine-tuning experiments.</p></div>
     </div></li>
     <li><div class="entry">
-      <div><a class="thumb" href="figs/coj-figure3.png" aria-label="View Chain-of-Jailbreak Figure 3"><img src="figs/coj-figure3.png" alt="Results across safety scenarios for four image-generation services, from the paper's Figure 3." loading="lazy"></a><p class="caption">Original Figure 3.</p></div>
+      <div><a class="thumb" href="research.html#coj" aria-label="View Chain-of-Jailbreak figures"><img src="figs/coj-figure3.png" alt="Reported jailbreak success rates across safety scenarios for four image-generation services, from the paper's Figure 3." loading="lazy"></a><p class="caption">Original Figure 3.</p></div>
       <div><h3 class="ptitle">Chain-of-Jailbreak Attack for Image Generation Models via Step by Step Editing</h3>
       <p class="authors">Wenxuan Wang, <span class="me">Kuiyi Gao</span>, Youliang Yuan, Jen-tse Huang, Qiuzhi Liu, Shuai Wang, Wenxiang Jiao, Zhaopeng Tu</p>
-      <div><span class="venue">Findings of ACL 2025</span><span class="links"><a href="https://aclanthology.org/2025.findings-acl.571/">paper</a><a href="https://github.com/Jarviswang94/Chain-of-Jailbreak">code &amp; data</a></span></div>
-      <p class="note">This study examines safety failures that accumulate over a sequence of image edits. I designed the study methodology, built part of the dataset, ran most of the attack and defense experiments, and contributed to the paper and rebuttal.</p></div>
+      <div><span class="venue">Findings of ACL 2025</span><span class="links"><a href="https://aclanthology.org/2025.findings-acl.571/">paper</a><a href="https://github.com/Jarviswang94/Chain-of-Jailbreak">code &amp; data</a><a href="research.html#coj">figures</a></span></div>
+      <p class="note">We study how a sequence of image edits can lead to unsafe outputs. I designed the study, built part of the dataset, ran most of the attack and defense experiments, and helped write the paper and rebuttal.</p></div>
     </div></li>
   </ol></div>
 </section>
 <section id="research">
   <div class="marg">Research</div>
   <div><h2>Ongoing work</h2>
-    <article class="research-item"><h3>GUI agents under interface noise</h3><p class="project-meta">CUHK · Prof. Michael R. Lyu · co-first-authored manuscript under review</p><p>I designed metrics for task completion, unsafe actions, and differences between clean and noisy action sequences on web and Android tasks, and contributed to the evaluation harness.</p></article>
-    <article class="research-item"><h3>Runtime safety for agent skills</h3><p class="project-meta">MBZUAI UGRIP · Dr. Steve Liu · continuing research</p><p>I built the runtime monitoring layer in a four-student UGRIP project. Current work uses typed Tickets to link approved permissions, observed effects, and safety decisions for later checking.</p><p class="links"><a href="https://github.com/KuiyiGao/OpenClaw-Skill-Hack">project code</a></p></article>
+    <article class="research-item"><h3>RealGUINoise: GUI agents under interface changes</h3><p class="project-meta">CUHK · Prof. Michael R. Lyu · co-first-authored manuscript under review</p><p>We compare agent behavior on clean and altered web and Android interfaces. I designed metrics for task completion, unsafe actions, and changes in action sequences, and contributed to the evaluation harness.</p></article>
+    <article class="research-item"><h3>Runtime safety for agent skills</h3><p class="project-meta">MBZUAI UGRIP · Dr. Steve Liu · continuing research</p><p>I built the runtime monitoring layer in a four-student UGRIP project. Current work checks actions against approved permissions and records the observations and decisions in typed Tickets.</p><p class="links"><a href="https://github.com/KuiyiGao/OpenClaw-Skill-Hack">project code</a></p></article>
   </div>
 </section>
 <section id="projects">
@@ -191,11 +195,11 @@
   <div><h2>Selected projects</h2><ul class="proj">
     <li id="memslot"><div class="entry">
       <div><a class="thumb" href="figs/memslot-saliency.png" aria-label="View saved MemSlot saliency output"><img src="figs/memslot-saliency.png" alt="Saved notebook output comparing supervised and unsupervised word saliency in a contract." loading="lazy"></a><p class="caption">Saved project notebook output.</p></div>
-      <div><h3>MemSlot: saliency for long contracts</h3><p class="project-meta">COMP 586 · UNC · 2026</p><p class="pd">I implemented learnable memory-slot attention over a frozen RoBERTa encoder. The scores guide text selection and document rendering; a separate pipeline passes OCR-decoded text to a QA reader. The project compares supervised and unsupervised saliency and includes text-pruning baselines. End-to-end evaluation remains unfinished.</p><p class="pl"><a href="https://github.com/KuiyiGao/Distorted-OCR-Compression">code &amp; notebooks</a></p></div>
+      <div><h3>MemSlot: saliency for long contracts</h3><p class="project-meta">COMP 586 · UNC · 2026</p><p class="pd">I implemented learnable memory-slot attention over frozen RoBERTa features to guide text selection and document rendering. The project includes supervised and unsupervised saliency, text-pruning baselines, and a pipeline that sends OCR-decoded text to a separate QA reader.</p><p class="pl"><a href="https://github.com/KuiyiGao/Distorted-OCR-Compression">code &amp; notebooks</a></p></div>
     </div></li>
     <li id="poetry"><div class="entry">
       <div><a class="thumb" href="figs/poetry-samples.jpg" aria-label="View original poetry image samples"><img src="figs/poetry-samples.jpg" alt="FLUX image grids from Imagist and Romantic poetry excerpts in the course archive." loading="lazy"></a><p class="caption">Original course-project samples.</p></div>
-      <div><h3>Poetry and image variation</h3><p class="project-meta">ENGE3940 · CUHK · 2025</p><p class="pd">I compared images generated from ten Imagist and Romantic poems with FLUX and Stable Diffusion. I used CLIP-based variation scores, examined prompt-length effects, and compared the poem-level scores statistically. The small sample and unresolved duplicate scores limit the conclusions about literary interpretation.</p></div>
+      <div><h3>Poetry and image variation</h3><p class="project-meta">ENGE3940 · CUHK · 2025</p><p class="pd">I analyzed CLIP-based variation scores for images generated with FLUX and Stable Diffusion from ten Imagist and Romantic poems. I compared the two poetry groups and examined the relationship between prompt length and image variation.</p></div>
     </div></li>
     <li id="text-ken"><h3>Text-KEN: novelty in text embeddings</h3><p class="project-meta">CUHK summer research · Prof. Farzan Farnia · 2025</p><p class="pd">I built a numerical prototype for comparing sentence-embedding distributions with RBF kernels and spectral entropy, and explored centering and whitening.</p></li>
     <li id="movability"><h3>Movability segmentation</h3><p class="project-meta">ELEG5491 · CUHK · 2025</p><p class="pd">A DeepLabV3 project that groups COCO-Stuff labels into four movability classes, with a custom ASPP head.</p><p class="pl"><a href="https://github.com/KuiyiGao/QuickMotionDetection">code</a></p></li>
@@ -223,7 +227,7 @@
 </section>
 <section id="contact"><div class="marg">Contact</div><div><h2>Contact</h2><p class="muted">For research discussions or questions about the projects above, email me at</p><a href="mailto:kuiyigao@unc.edu">kuiyigao@unc.edu</a></div></section>
 </main>
-<footer><div class="wrap">Kuiyi (Cory) Gao · September 2026 · <a href="FIGURE_SOURCES.md">Figure sources</a></div></footer>
+<footer><div class="wrap">Kuiyi (Cory) Gao · September 2026 · <a href="research.html">Research figures</a> · <a href="FIGURE_SOURCES.md">Sources</a></div></footer>
 <script>
 (function(){
   const root=document.documentElement, key='kg-theme', button=document.getElementById('themeToggle');
