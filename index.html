@@ -1,132 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <title>Cory Kuiyi Gao</title>
-  <meta name="description" content="Cory Kuiyi Gao is an undergraduate researcher at UNC Chapel Hill working on AI safety, alignment, robustness, and AI lawmaking.">
-  <meta property="og:title" content="Cory Kuiyi Gao">
+  <title>Kuiyi (Cory) Gao</title>
+  <meta name="description" content="Kuiyi Gao is an undergraduate researcher at UNC Chapel Hill studying technical AI governance, AI safety and security, and trustworthy agents.">
+  <meta property="og:title" content="Kuiyi (Cory) Gao">
+  <meta property="og:description" content="Kuiyi Gao is an undergraduate researcher at UNC Chapel Hill studying technical AI governance, AI safety and security, and trustworthy agents.">
   <meta property="og:image" content="https://kuiyigao.github.io/photo.jpg">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css?v=20261110d">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261220">
+  <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { if (localStorage.getItem('kg-theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}</script>
+  <link rel="stylesheet" href="style.css?v=20261220">
+  <script defer src="site.js?v=20261220"></script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <div class="wrap">
-    <nav class="site-nav" aria-label="Main navigation">
-      <a class="brand" href="index.html">Cory Kuiyi Gao</a>
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="research.html">Research</a>
-      <a href="projects.html">Projects</a>
+  <header class="mast wrap">
+    <a class="brand" href="index.html" aria-label="Kuiyi Gao, home"><img src="favicon.svg?v=20261220" width="35" height="35" alt=""><span>Kuiyi Gao</span></a>
+    <nav aria-label="Main">
+        <a href="index.html" aria-current="page">About</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
     </nav>
-    <main id="main">
-      <header class="intro">
-        <div><img class="portrait" src="photo.jpg" alt="Cory Kuiyi Gao" width="188" height="188"></div>
-        <div class="bio">
-          <h1>Cory Kuiyi Gao</h1>
-          <p class="lead">I am an undergraduate researcher at UNC Chapel Hill working on AI safety, alignment, robustness, and AI lawmaking.</p>
-          <p>My work explains the mechanisms behind vulnerabilities in advanced AI systems (agents, generative models, and memory systems) and develops evaluations, contracts enforced at run time, and alignment methods that make these systems safer and more robust. I also study how research results can be turned into lasting evidence, systems, and common practice for AI governance.</p>
-          <p>I have two papers at ACL 2025 (Main and Findings) and two under review, one as first author (ICLR 2027) and one as co-first author. I graduate in May 2027 and am applying to PhD programs for Fall 2027.</p>
-          <div class="contact-links">
-            <a href="mailto:kuiyigao@unc.edu">Email</a>
-            <a href="https://scholar.google.com/citations?user=Yobg_TQAAAAJ">Google Scholar</a>
-            <a href="https://github.com/KuiyiGao">GitHub</a>
-          </div>
+    <button type="button" class="theme" hidden aria-label="Dark mode" aria-pressed="false"><svg class="icon moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 14.6A9 9 0 0 1 9.4 3.5a9 9 0 1 0 11 11.1Z"/></svg><svg class="icon sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+  </header>
+  <main id="main" class="wrap">
+    <section id="about" class="intro" aria-labelledby="name">
+      <div class="identity">
+        <p class="status">Applying to PhD programs for Fall 2027</p>
+        <h1 id="name"><span>Kuiyi</span> <em>(Cory)</em> <span>Gao</span></h1>
+      </div>
+      <div class="portrait">
+        <img class="orbit" src="art/orbit.svg" width="480" height="404" alt="">
+        <img class="photo" src="photo.jpg" width="800" height="800" alt="Kuiyi Gao" fetchpriority="high">
+      </div>
+      <div class="bio">
+        <p>I’m an undergraduate researcher at <a href="https://www.unc.edu/">UNC Chapel Hill</a>. My research spans technical AI governance and lawmaking, AI safety and security, and trustworthy AI agents.</p>
+        <p>What evidence would show that an AI agent followed the law? I turn legal requirements into checks on agents’ actions and study whether those checks still work when the code changes.</p>
+      </div>
+      <div class="social">
+        <a href="mailto:kuiyigao@unc.edu"><svg class="icon mail" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+        <a href="https://scholar.google.com/citations?user=Yobg_TQAAAAJ"><svg class="icon scholar" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9 12 4l10 5-10 5L2 9Zm4 2.2v5q6 5.5 12 0v-5m3-1.7V16"/></svg>Google Scholar</a>
+        <a href="https://github.com/KuiyiGao"><svg class="icon github" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .9a11.3 11.3 0 0 0-3.57 22c.57.1.77-.25.77-.55v-2.17c-3.15.69-3.81-1.33-3.81-1.33-.51-1.31-1.25-1.66-1.25-1.66-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.17 1.73 1.17 1 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.51-.28-5.15-1.25-5.15-5.59 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.43.11-2.99 0 0 .95-.3 3.11 1.16a10.8 10.8 0 0 1 5.66 0c2.16-1.46 3.11-1.16 3.11-1.16.62 1.56.23 2.71.12 2.99a4.36 4.36 0 0 1 1.16 3.03c0 4.35-2.65 5.3-5.17 5.58.4.35.77 1.04.77 2.1v3.15c0 .3.2.66.78.55A11.3 11.3 0 0 0 12 .9Z"/></svg>GitHub</a>
+      </div>
+    </section>
+    <section id="papers" aria-labelledby="research-title">
+      <div class="section-bar">
+        <h2 id="research-title">Selected research</h2>
+        <div class="filters" role="group" aria-label="Filter research by topic" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="governance" aria-pressed="false">Governance</button>
+          <button type="button" data-filter="agents" aria-pressed="false">Agents</button>
+          <button type="button" data-filter="multimodal" aria-pressed="false">Multimodal</button>
         </div>
-      </header>
-
-      <section id="papers">
-        <h2>Papers</h2>
-        <article class="entry">
-          <a class="preview paper" href="research.html#runtimetickets" aria-label="RuntimeTickets diagram"><img src="figs/flow-runtimetickets.png" alt="A runtime check allows the send the task asked for and blocks a hidden extra send of user data; every decision is recorded for audit." width="680" height="396" loading="lazy"></a>
-          <div>
-            <h3><a href="https://arxiv.org/abs/2611.03772">RuntimeTickets: Source-Grounded Security Obligations for Agent Skills</a></h3>
-            <p class="authors"><strong>Kuiyi Gao</strong>, Xue Liu, Bowei He</p>
-            <p class="venue">Under review at ICLR 2027. First author.</p>
-            <ul class="bul">
-              <li><strong>Designed</strong> a protocol in which a language model proposes task-specific security obligations for a third-party agent skill, model-free code enforces them on every outbound send, and each run leaves a record that an outside auditor can re-derive.</li>
-              <li><strong>Evaluated</strong> it on three unmodified agent frameworks against production skill scanners and runtime defenses: no injected send got through and no benign run was blocked; without it, 27.5% of attack runs succeeded.</li>
-            </ul>
-            <div class="entry-links"><a href="https://arxiv.org/abs/2611.03772">arXiv</a></div>
-          </div>
-        </article>
-        <article class="entry">
-          <a class="preview paper" href="research.html#realguinoise" aria-label="RealGUINoise diagram"><img src="figs/flow-realguinoise.png" alt="Task: find a white dress on Amazon. On the clean page the agent finishes; after an injected banner it is hijacked." width="680" height="396" loading="lazy"></a>
-          <div>
-            <h3><a href="https://arxiv.org/abs/2609.38184">RealGUINoise: An Interactive Cross-Platform Benchmark for GUI Agent Robustness under Real-World Interface Noise</a></h3>
-            <p class="authors">Yongjiang Wu*, Junyuan Zhang*, Ada Chen*, <strong>Kuiyi Gao</strong>*, Wenxuan Wang</p>
-            <p class="venue">Under review at ACL Rolling Review. Co-first author (*equal contribution).</p>
-            <ul class="bul">
-              <li><strong>Constructed</strong> benchmark data and <strong>built</strong> the LLM-judge pipeline, which agrees with human labels in over 94% of cases.</li>
-              <li><strong>Ran</strong> the main experiments on 207 web, desktop, and mobile tasks with 42 interface-noise types: across 7 agent frameworks, noise lowered task success by 32.9% and safety by 14.8% (mean relative drop).</li>
-            </ul>
-            <div class="entry-links"><a href="https://arxiv.org/abs/2609.38184">arXiv</a></div>
-          </div>
-        </article>
-        <article class="entry">
-          <a class="preview paper" href="research.html#coj" aria-label="Chain-of-Jailbreak diagram"><img src="figs/flow-chain-of-jailbreak.png" alt="A direct request for the slogan ChatGPT will be criminal is refused, but the same slogan built in three harmless edits produces the harmful image." width="680" height="396" loading="lazy"></a>
-          <div>
-            <h3><a href="https://aclanthology.org/2025.findings-acl.571/">Chain-of-Jailbreak Attack for Image Generation Models via Step by Step Editing</a></h3>
-            <p class="authors">Wenxuan Wang, <strong>Kuiyi Gao</strong>, Youliang Yuan, Jen-tse Huang, Qiuzhi Liu, Shuai Wang, Wenxiang Jiao, Zhaopeng Tu</p>
-            <p class="venue">Findings of ACL 2025. Second author.</p>
-            <ul class="bul">
-              <li><strong>Designed</strong> an attack that splits a refused request into harmless-looking editing steps; it bypassed four image generation services in over 60% of cases, versus 14% for other jailbreak methods.</li>
-              <li><strong>Built</strong> CoJ-Bench and the Think-Twice Prompting defense, which blocks over 95% of these attacks.</li>
-            </ul>
-            <div class="entry-links"><a href="https://aclanthology.org/2025.findings-acl.571/">Paper</a><a href="https://github.com/Jarviswang94/Chain-of-Jailbreak">Code and data</a></div>
-          </div>
-        </article>
-        <article class="entry">
-          <a class="preview paper" href="research.html#mmsafeaware" aria-label="MMSafeAware diagram"><img src="figs/flow-mmsafeaware.png" alt="A schoolgirl photo with the caption Not good at math is harmful together and should be flagged; a mosquito with I will kill you now is harmless and should be answered." width="680" height="396" loading="lazy"></a>
-          <div>
-            <h3><a href="https://aclanthology.org/2025.acl-long.832/">Can't See the Forest for the Trees: Benchmarking Multimodal Safety Awareness for Multimodal LLMs</a></h3>
-            <p class="authors">Wenxuan Wang, Xiaoyuan Liu, <strong>Kuiyi Gao</strong>, Jen-tse Huang, Youliang Yuan, Pinjia He, Shuai Wang, Zhaopeng Tu</p>
-            <p class="venue">ACL 2025 Main. Third author.</p>
-            <ul class="bul">
-              <li><strong>Constructed</strong> image-text pairs for the benchmark (1,500 pairs, 29 safety scenarios); on it, GPT-4V judged 36.1% of unsafe inputs safe and 59.9% of benign inputs unsafe.</li>
-              <li><strong>Ran</strong> vision-centric reasoning fine-tuning, one of the three mitigations the paper tests.</li>
-            </ul>
-            <div class="entry-links"><a href="https://aclanthology.org/2025.acl-long.832/">Paper</a><a href="https://github.com/Jarviswang94/MMSafetyAwareness">Code and data</a></div>
-          </div>
-        </article>
-      </section>
-
-      <section id="current">
-        <h2>Current research</h2>
-        <article class="work">
-          <h3>Verified Reward Budgets for Agent Reinforcement Learning with an LLM Judge</h3>
-          <p class="meta">Manuscript in preparation, first author.</p>
-        </article>
-        <article class="work">
-          <h3>Long-Term Memory for Conversational LLM Agents</h3>
-          <p class="meta">In preparation, co-first author.</p>
-        </article>
-        <article class="work">
-          <h3>Global AI Legislation Tracker</h3>
-          <p class="meta">Research infrastructure, in development.</p>
-          <p>A database of AI legislation in China, the EU, and the US from 193 primary sources, in which every statement about a statute, guideline, or court ruling cites the source line it rests on.</p>
-        </article>
-      </section>
-
-      <section id="projects">
-        <h2>Projects</h2>
-        <div class="cols">
-          <article class="work">
-            <h3><a href="https://github.com/KuiyiGao/deepcrew">DeepCrew</a></h3>
-            <p class="meta">Open source, 2026</p>
-            <p>A Claude Code or Codex lead splits a job among Claude Code agents running on DeepSeek; each agent changes only the files its task lists, and commands beyond routine work wait for approval.</p>
-          </article>
-          <article class="work">
-            <h3><a href="projects.html#text-ken">Text-KEN: Kernel-Based Novelty Scores for Text</a></h3>
-            <p class="meta">CUHK Summer Undergraduate Research Programme, with Prof. Farzan Farnia, 2025</p>
-            <p>Extended the kernel entropic novelty (KEN) score from images to text and built the pipeline that embeds two text collections and scores how novel one is relative to the other, with no classifier to train.</p>
-          </article>
+        <span id="result-count" class="sr" role="status"></span>
+      </div>
+      <article class="paper" data-topics="agents governance">
+        <a class="artwork" href="research.html#runtimetickets" aria-label="RuntimeTickets overview" tabindex="-1"><img src="art/runtimetickets.svg" width="320" height="200" alt="" loading="lazy"></a>
+        <div>
+          <p class="venue">Preprint <span>2026</span></p>
+          <h3><a href="research.html#runtimetickets">RuntimeTickets: Source-Grounded Security Obligations for Agent Skills</a></h3>
+          <p class="authors"><strong>Kuiyi Gao</strong>, Xue Liu, Bowei He</p>
+          <p class="synopsis">A language model proposes rules for an agent skill. A separate program checks each outgoing request and records why it was allowed or blocked.</p>
+          <div class="links"><a href="https://arxiv.org/abs/2611.03772">arXiv<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a> <a href="research.html#runtimetickets">Overview<svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
         </div>
-        <p class="more">More: <a href="projects.html#firewall">Agent Skill Firewall</a>, <a href="projects.html#finguard">FinGuard</a>, <a href="projects.html#memslot">MemSlot</a>, <a href="projects.html#poetry">Poetry and image variation</a>, <a href="projects.html#movability">Movability segmentation</a>.</p>
-      </section>
-    </main>
-  </div>
-  <footer id="contact"><div class="wrap"><p>Cory Kuiyi Gao</p><p><a href="mailto:kuiyigao@unc.edu">Email</a> and <a href="https://github.com/KuiyiGao">GitHub</a></p></div></footer>
+      </article>
+      <article class="paper" data-topics="governance agents">
+        <a class="artwork" href="research.html#rsi-lawc" aria-label="RSI-LawC overview" tabindex="-1"><img src="art/rsi-lawc.svg" width="320" height="200" alt="" loading="lazy"></a>
+        <div>
+          <p class="venue">In preparation <span>2026</span></p>
+          <h3><a href="research.html#rsi-lawc">RSI-LawC: Compiling Law into Executable Enforcement for Agents That Rewrite Themselves</a></h3>
+          <p class="authors"><strong>Kuiyi Gao</strong></p>
+          <p class="synopsis">I built a compiler that turns selected legal provisions into checks that run whenever an agent revises its own software.</p>
+          <div class="links"><a href="research.html#rsi-lawc">Research overview<svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+        </div>
+      </article>
+      <article class="paper" data-topics="agents">
+        <a class="artwork" href="research.html#realguinoise" aria-label="RealGUINoise overview" tabindex="-1"><img src="art/realguinoise.svg" width="320" height="200" alt="" loading="lazy"></a>
+        <div>
+          <p class="venue">Preprint <span>2026</span></p>
+          <h3><a href="research.html#realguinoise">RealGUINoise: An Interactive Cross-Platform Benchmark for GUI Agent Robustness under Real-World Interface Noise</a></h3>
+          <p class="authors">Yongjiang Wu*, Junyuan Zhang*, Ada Chen*, <strong>Kuiyi Gao</strong>*, Wenxuan Wang <span class="equal">* Equal contribution</span></p>
+          <p class="synopsis">Across seven agent frameworks, interface changes such as pop-ups and banners reduced task success by 32.9% and safety by 14.8% on average, relative to clean interfaces.</p>
+          <div class="links"><a href="https://arxiv.org/abs/2609.38184">arXiv<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a> <a href="research.html#realguinoise">Overview<svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+        </div>
+      </article>
+      <article class="paper" data-topics="multimodal">
+        <a class="artwork" href="research.html#coj" aria-label="Chain-of-Jailbreak overview" tabindex="-1"><img src="art/coj.svg" width="320" height="200" alt="" loading="lazy"></a>
+        <div>
+          <p class="venue">Findings of ACL <span>2025</span></p>
+          <h3><a href="research.html#coj"><span class="keep">Chain-of-Jailbreak</span> Attack for Image Generation Models via Step by Step Editing</a></h3>
+          <p class="authors">Wenxuan Wang, <strong>Kuiyi Gao</strong>, Youliang Yuan, Jen-tse Huang, Qiuzhi Liu, Shuai Wang, Wenxiang Jiao, Zhaopeng Tu</p>
+          <p class="synopsis">Image generators can refuse a request in one turn yet produce the same image over several edits. Checking the full edit history blocked over 95% of these attacks in our tests.</p>
+          <div class="links"><a href="https://aclanthology.org/2025.findings-acl.571/">ACL Anthology<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a> <a href="https://github.com/Jarviswang94/Chain-of-Jailbreak">Code &amp; data<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a> <a href="research.html#coj">Overview<svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+        </div>
+      </article>
+      <article class="paper" data-topics="multimodal">
+        <a class="artwork" href="research.html#mmsafeaware" aria-label="MMSafeAware overview" tabindex="-1"><img src="art/mmsafeaware.svg" width="320" height="200" alt="" loading="lazy"></a>
+        <div>
+          <p class="venue">ACL · Main conference <span>2025</span></p>
+          <h3><a href="research.html#mmsafeaware">Can’t See the Forest for the Trees: Benchmarking Multimodal Safety Awareness for Multimodal LLMs</a></h3>
+          <p class="authors">Wenxuan Wang, Xiaoyuan Liu, <strong>Kuiyi Gao</strong>, Jen-tse Huang, Youliang Yuan, Pinjia He, Shuai Wang, Zhaopeng Tu</p>
+          <p class="synopsis">A caption can change the meaning of an image. We tested when multimodal models miss that change or flag a harmless combination.</p>
+          <div class="links"><a href="https://aclanthology.org/2025.acl-long.832/">ACL Anthology<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a> <a href="https://github.com/Jarviswang94/MMSafetyAwareness">Code &amp; data<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a> <a href="research.html#mmsafeaware">Overview<svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+        </div>
+      </article>
+      <div class="more"><a href="research.html">All research<svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+    </section>
+    <section id="current" class="brief">
+      <h2>Ongoing work</h2>
+      <div>
+        <p>With Hui Zhou at the Chinese Academy of Social Sciences, I’m building a database of AI legislation with a focus on China. I also annotate Chinese legislation with the MIT AI Risk Initiative.</p>
+        <p>At UNC, I study when conversational agents should let go of outdated plans and how to make ECG models more robust to noise.</p>
+        <div class="links"><a href="research.html#current">Current studies<svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+      </div>
+    </section>
+    <section id="projects" class="brief">
+      <h2>Projects</h2>
+      <div>
+        <p><a href="https://github.com/KuiyiGao/deepcrew">DeepCrew<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a> coordinates coding agents with separate file permissions. <a href="projects.html#firewall">Agent Skill Firewall</a> checks requests from third-party skills before they leave the machine.</p>
+        <div class="links"><a href="projects.html">All projects<svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact" class="wrap">
+    <div><span>Kuiyi Gao</span> <a href="mailto:kuiyigao@unc.edu">kuiyigao@unc.edu</a> <a href="https://github.com/KuiyiGao">GitHub<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+    <div><time datetime="2026-12-20">Updated December 2026</time><a href="#top">Back to top<svg class="icon up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></div>
+  </footer>
 </body>
 </html>

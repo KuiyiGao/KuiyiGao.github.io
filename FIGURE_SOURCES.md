@@ -25,9 +25,9 @@ These repository files are linked for source comparison. The figures hosted here
 - `figs/memslot-saliency.png`: Original PNG embedded in cell 6 (zero-based) of [MemSlot_Report.ipynb](https://github.com/KuiyiGao/memslot/blob/5054ba262005f4074f453550459d014d93c06738/notebooks/MemSlot_Report.ipynb). Saved course-project output, extracted without modification.
 - `figs/poetry-samples.jpg`: Two archived FLUX image grids from Kuiyi Gao's ENGE3940 project (2025), arranged with labels. The selected examples are illustrative and do not establish a measured difference between literary movements.
 
-## Homepage diagrams
+## Research overview diagrams
 
-The four images next to the papers on the homepage are diagrams drawn by Kuiyi Gao. Each shows the paper's setting with one real example.
+The four flow diagrams on the research page were drawn by Kuiyi Gao. Each shows the paper's setting with one real example.
 
 - `figs/flow-mmsafeaware.png`: uses the example images of Figure 1 of [Wang et al., ACL 2025](https://aclanthology.org/2025.acl-long.832/), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - `figs/flow-chain-of-jailbreak.png`: uses the generated images of Figure 1 of [Wang et al., Findings of ACL 2025](https://aclanthology.org/2025.findings-acl.571/), under CC BY 4.0.
@@ -43,3 +43,9 @@ Creator and copyright fields are embedded in each file.
 - Source PDF SHA-256: `376f206d540c3b0fe654b4d14f2417d2abcf0ac784ed9c4bd7b86f271aed1c5b`
 - Extracted PNG SHA-256: `9b39dccdf2039af1e77cd69b1efb37097789824e4942d25d8288dd2594381f02`
 - Image size: 2048 × 1024; PDF image object 23.
+
+## Site artwork and typography
+
+The illustrations in `art/` and the site icon are decorative vector drawings. No measurements or paper figures were used to create the illustrations. For examples and quantitative results, see the figures and papers linked from the research page.
+
+Newsreader and DM Sans are served locally under their respective SIL Open Font Licenses in the fonts folder.

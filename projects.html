@@ -1,87 +1,112 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <title>Projects - Cory Kuiyi Gao</title>
-  <meta name="description" content="Open-source tools, summer research, and course projects by Cory Kuiyi Gao.">
-  <meta property="og:title" content="Projects - Cory Kuiyi Gao">
+  <title>Projects · Kuiyi Gao</title>
+  <meta name="description" content="Open-source tools, research prototypes, and course projects by Kuiyi Gao.">
+  <meta property="og:title" content="Projects · Kuiyi Gao">
+  <meta property="og:description" content="Open-source tools, research prototypes, and course projects by Kuiyi Gao.">
   <meta property="og:image" content="https://kuiyigao.github.io/photo.jpg">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css?v=20261110d">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261220">
+  <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { if (localStorage.getItem('kg-theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}</script>
+  <link rel="stylesheet" href="style.css?v=20261220">
+  <script defer src="site.js?v=20261220"></script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <div class="wrap">
-    <nav class="site-nav" aria-label="Main navigation">
-      <a class="brand" href="index.html">Cory Kuiyi Gao</a>
-      <a href="index.html">Home</a>
-      <a href="research.html">Research</a>
-      <a href="projects.html" aria-current="page">Projects</a>
+  <header class="mast wrap">
+    <a class="brand" href="index.html" aria-label="Kuiyi Gao, home"><img src="favicon.svg?v=20261220" width="35" height="35" alt=""><span>Kuiyi Gao</span></a>
+    <nav aria-label="Main">
+        <a href="index.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html" aria-current="page">Projects</a>
     </nav>
-    <main id="main">
-      <header class="page-heading">
-        <h1>Projects</h1>
-        <p>Open-source tools, a hackathon build, summer research, and course projects.</p>
-        <nav class="subnav" aria-label="Projects"><a href="#deepcrew">DeepCrew</a><a href="#firewall">Agent Skill Firewall</a><a href="#finguard">FinGuard</a><a href="#text-ken">Text-KEN</a><a href="#memslot">MemSlot</a><a href="#poetry">Poetry and image variation</a><a href="#movability">Movability segmentation</a></nav>
-      </header>
-      <section class="detail" id="deepcrew">
-        <h2>DeepCrew</h2>
-        <p class="meta">Open source, 2026</p>
-        <p>A Claude Code or Codex lead splits a coding job among Claude Code agents running on DeepSeek. Each agent changes only the files its task lists, and commands beyond routine work wait for approval.</p>
-        <div class="overview-links"><a href="https://github.com/KuiyiGao/deepcrew">Code</a></div>
-      </section>
-      <section class="detail" id="firewall">
-        <h2>Agent Skill Firewall</h2>
-        <p class="meta">MBZUAI UGRIP team project, 2026</p>
-        <p>An egress proxy that allows, holds, or blocks each request a third-party agent skill makes.</p>
-        <div class="overview-links"><a href="https://github.com/KuiyiGao/agent-skill-firewall">Code</a></div>
-      </section>
-      <section class="detail" id="finguard">
-        <h2>FinGuard</h2>
-        <p class="meta">HackNC 2026, team of three</p>
-        <p>An AI money agent that shows where every number came from and asks for a one-time code before it pays.</p>
-        <div class="overview-links"><a href="https://github.com/KuiyiGao/finguard">Code</a></div>
-      </section>
-      <section class="detail" id="text-ken">
-        <h2>Text-KEN: kernel-based novelty scores for text</h2>
-        <p class="meta">CUHK Summer Undergraduate Research Programme, with Prof. Farzan Farnia</p>
-        <p>Text-KEN extends the kernel entropic novelty (KEN) score from images to text. I built the pipeline that embeds two text collections and scores how novel one is relative to the other, with no classifier to train.</p>
-      </section>
-      <section class="detail" id="memslot">
-        <h2>MemSlot: long-document retrieval and compression</h2>
-        <p class="meta">Natural language processing course project, UNC</p>
-        <p>MemSlot treats long-document question answering as a retrieval and compression problem before OCR. I built the neural retriever, document rendering, pruning baselines, and evaluation notebooks.</p>
-        <div class="overview-links"><a href="https://github.com/KuiyiGao/memslot">Code and notebooks</a></div>
-        <figure class="figure result figure-frame">
-          <a href="figs/memslot-saliency.png" aria-label="Open full-size MemSlot saliency output"><img src="figs/memslot-saliency.png" alt="Saved notebook output comparing supervised and unsupervised saliency on contract words." loading="lazy" width="1945" height="761"></a>
-          <figcaption>Saved saliency output along a contract. The horizontal axis is word position; the bars are word-importance scores from two checkpoints.</figcaption>
-        </figure>
-      </section>
-      <section class="detail" id="poetry">
-        <h2>Poetry and image variation</h2>
-        <p class="meta">AI and language course project, CUHK</p>
-        <p>Images generated from Imagist poems varied less than images from Romantic poems: a CLIP-based score of 0.12 against 0.28 with FLUX.1-dev, five poems per group. I generated images with FLUX and Stable Diffusion and compared the scores in Python.</p>
-        <figure class="figure result figure-frame">
-          <a href="figs/poetry-samples.jpg" aria-label="Open full-size poetry image samples"><img src="figs/poetry-samples.jpg" alt="Selected FLUX images generated from Imagist and Romantic poetry excerpts." loading="lazy" width="2080" height="1150"></a>
-          <figcaption>FLUX images grouped by poem excerpt.</figcaption>
-        </figure>
-        <div class="overview-links"><a href="https://github.com/KuiyiGao/poetry-image-variation">Code and data</a></div>
-      </section>
-      <section class="detail" id="movability">
-        <h2>Movability segmentation</h2>
-        <p class="meta">Deep learning course project, CUHK</p>
-        <p>This project groups objects by how they can move, then predicts those classes across a scene. I adapted a semantic-segmentation model and built the data remapping, preprocessing, training, and checkpoint-inference pipeline. In the course report it reached 0.638 validation mIoU at 58 FPS.</p>
-        <div class="overview-links"><a href="https://github.com/KuiyiGao/movability-segmentation">Code and report</a></div>
-        <figure class="figure result figure-frame">
-          <a href="figs/movability-report-predictions.png" aria-label="Open movability prediction examples"><img src="figs/movability-report-predictions.png" alt="Archived photographs with predicted movability classes overlaid in color." loading="lazy" width="2048" height="1024"></a>
-          <figcaption>Prediction examples saved in the course report after 50 training epochs.</figcaption>
-        </figure>
-      </section>
-      <p class="back-link"><a href="index.html#projects">Back to home</a></p>
-    </main>
-  </div>
-  <footer id="contact"><div class="wrap"><p>Cory Kuiyi Gao</p><p><a href="mailto:kuiyigao@unc.edu">Email</a> and <a href="https://github.com/KuiyiGao">GitHub</a></p></div></footer>
+    <button type="button" class="theme" hidden aria-label="Dark mode" aria-pressed="false"><svg class="icon moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 14.6A9 9 0 0 1 9.4 3.5a9 9 0 1 0 11 11.1Z"/></svg><svg class="icon sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+  </header>
+  <main id="main" class="wrap">
+    <header class="page-heading">
+      <h1>Projects</h1>
+      <p>Open-source tools for working with agents, a hackathon project, and experiments from UNC and the Chinese University of Hong Kong.</p>
+    </header>
+    <div class="catalog">
+      <nav class="contents" aria-label="Project index">
+        <a href="#deepcrew">DeepCrew</a>
+        <a href="#firewall">Agent Skill Firewall</a>
+        <a href="#finguard">FinGuard</a>
+        <a href="#text-ken">Text-KEN</a>
+        <a href="#memslot">MemSlot</a>
+        <a href="#poetry">Poetry and images</a>
+        <a href="#movability">Movability</a>
+      </nav>
+      <div class="chapters">
+        <article id="deepcrew" class="study project">
+          <p class="meta">Open source, 2026</p>
+          <h2>DeepCrew</h2>
+          <p>DeepCrew lets Claude Code or Codex divide a coding job among several Claude Code agents running on DeepSeek. Each agent changes only the files its task lists, and commands beyond routine work wait for approval.</p>
+          <div class="links"><a href="https://github.com/KuiyiGao/deepcrew">GitHub<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+
+        </article>
+        <article id="firewall" class="study project">
+          <p class="meta">MBZUAI UGRIP team project, 2026</p>
+          <h2>Agent Skill Firewall</h2>
+          <p>An egress proxy that allows, holds, or blocks each request a third-party agent skill makes.</p>
+          <div class="links"><a href="https://github.com/KuiyiGao/agent-skill-firewall">GitHub<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+
+        </article>
+        <article id="finguard" class="study project">
+          <p class="meta">HackNC 2026, team of three</p>
+          <h2>FinGuard</h2>
+          <p>We built a financial assistant that shows the source of each number and asks for a one-time code before it makes a payment.</p>
+          <div class="links"><a href="https://github.com/KuiyiGao/finguard">GitHub<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+
+        </article>
+        <article id="text-ken" class="study project">
+          <p class="meta">CUHK Summer Undergraduate Research Programme, with Prof. Farzan Farnia</p>
+          <h2>Text-KEN: kernel-based novelty scores for text</h2>
+          <p>Text-KEN extends the kernel entropic novelty (KEN) score from images to text. I built the pipeline that embeds two text collections and scores how novel one is relative to the other, with no classifier to train.</p>
+
+
+        </article>
+        <article id="memslot" class="study project">
+          <p class="meta">Natural language processing course project, UNC</p>
+          <h2>MemSlot: long-document retrieval and compression</h2>
+          <p>MemSlot treats long-document question answering as a retrieval and compression problem before optical character recognition. I built the neural retriever, document rendering, pruning baselines, and evaluation notebooks.</p>
+          <div class="links"><a href="https://github.com/KuiyiGao/memslot">Code and notebooks<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+          <figure class="figure result figure-frame">
+                  <a href="figs/memslot-saliency.png" aria-label="Open full-size MemSlot saliency output"><img src="figs/memslot-saliency.png" alt="Saved notebook output comparing supervised and unsupervised saliency on contract words." loading="lazy" width="1945" height="761"></a>
+                  <figcaption>Saved saliency output along a contract. The horizontal axis is word position. The bars are word-importance scores from two checkpoints.</figcaption>
+                </figure>
+        </article>
+        <article id="poetry" class="study project">
+          <p class="meta">AI and language course project, CUHK</p>
+          <h2>Poetry and image variation</h2>
+          <p>In a small comparison of five poems per group, FLUX.1-dev images from Imagist poems had a lower CLIP-based variation score (0.12) than those from Romantic poems (0.28). I generated images with FLUX and Stable Diffusion and compared the scores in Python.</p>
+          <div class="links"><a href="https://github.com/KuiyiGao/poetry-image-variation">Code and data<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+          <figure class="figure result figure-frame">
+                  <a href="figs/poetry-samples.jpg" aria-label="Open full-size poetry image samples"><img src="figs/poetry-samples.jpg" alt="Selected FLUX images generated from Imagist and Romantic poetry excerpts." loading="lazy" width="2080" height="1150"></a>
+                  <figcaption>FLUX images grouped by poem excerpt.</figcaption>
+                </figure>
+        </article>
+        <article id="movability" class="study project">
+          <p class="meta">Deep learning course project, CUHK</p>
+          <h2>Movability segmentation</h2>
+          <p>This project groups objects by how they can move, then predicts those classes across a scene. I adapted a semantic-segmentation model and built the data remapping, preprocessing, training, and checkpoint-inference pipeline. In the course report it reached 0.638 validation mIoU at 58 FPS.</p>
+          <div class="links"><a href="https://github.com/KuiyiGao/movability-segmentation">Code and report<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+          <figure class="figure result figure-frame">
+                  <a href="figs/movability-report-predictions.png" aria-label="Open movability prediction examples"><img src="figs/movability-report-predictions.png" alt="Archived photographs with predicted movability classes overlaid in color." loading="lazy" width="2048" height="1024"></a>
+                  <figcaption>Prediction examples saved in the course report after 50 training epochs.</figcaption>
+                </figure>
+        </article>
+      </div>
+    </div>
+  </main>
+  <footer id="contact" class="wrap">
+    <div><span>Kuiyi Gao</span> <a href="mailto:kuiyigao@unc.edu">kuiyigao@unc.edu</a> <a href="https://github.com/KuiyiGao">GitHub<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+    <div><time datetime="2026-12-20">Updated December 2026</time><a href="#top">Back to top<svg class="icon up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></div>
+  </footer>
 </body>
 </html>

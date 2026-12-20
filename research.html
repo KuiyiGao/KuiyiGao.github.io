@@ -1,99 +1,135 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <title>Research - Cory Kuiyi Gao</title>
-  <meta name="description" content="Research by Cory Kuiyi Gao on AI safety, alignment, robustness, and AI lawmaking.">
-  <meta property="og:title" content="Research - Cory Kuiyi Gao">
+  <title>Research · Kuiyi Gao</title>
+  <meta name="description" content="Papers, preprints, and ongoing research by Kuiyi Gao on AI governance, agent security, and multimodal safety.">
+  <meta property="og:title" content="Research · Kuiyi Gao">
+  <meta property="og:description" content="Papers, preprints, and ongoing research by Kuiyi Gao on AI governance, agent security, and multimodal safety.">
   <meta property="og:image" content="https://kuiyigao.github.io/photo.jpg">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css?v=20261110d">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261220">
+  <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { if (localStorage.getItem('kg-theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}</script>
+  <link rel="stylesheet" href="style.css?v=20261220">
+  <script defer src="site.js?v=20261220"></script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <div class="wrap">
-    <nav class="site-nav" aria-label="Main navigation">
-      <a class="brand" href="index.html">Cory Kuiyi Gao</a>
-      <a href="index.html">Home</a>
-      <a href="research.html" aria-current="page">Research</a>
-      <a href="projects.html">Projects</a>
+  <header class="mast wrap">
+    <a class="brand" href="index.html" aria-label="Kuiyi Gao, home"><img src="favicon.svg?v=20261220" width="35" height="35" alt=""><span>Kuiyi Gao</span></a>
+    <nav aria-label="Main">
+        <a href="index.html">About</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="projects.html">Projects</a>
     </nav>
-    <main id="main">
-      <header class="page-heading">
-        <h1>Research</h1>
-        <p>AI safety, alignment, robustness, and AI lawmaking.</p>
-        <nav class="subnav" aria-label="Studies"><a href="#runtimetickets">RuntimeTickets</a><a href="#realguinoise">RealGUINoise</a><a href="#coj">Chain-of-Jailbreak</a><a href="#mmsafeaware">MMSafeAware</a><a href="#current">Current research</a></nav>
-      </header>
-      <section class="detail" id="runtimetickets">
-        <h2>RuntimeTickets: Source-Grounded Security Obligations for Agent Skills</h2>
-        <p class="meta">ICLR 2027 under review, first author; with Prof. Xue (Steve) Liu and Bowei He (MBZUAI and McGill).</p>
-        <ul class="bul">
-          <li><strong>Designed</strong> a protocol in which a language model proposes task-specific security obligations for a third-party agent skill, model-free code enforces them on every outbound send, and each run leaves a record that an outside auditor can re-derive.</li>
-          <li><strong>Evaluated</strong> it on three unmodified agent frameworks against production skill scanners and runtime defenses: no injected send got through and no benign run was blocked; without it, 27.5% of attack runs succeeded.</li>
-        </ul>
-        <div class="overview-links"><a href="https://arxiv.org/abs/2611.03772">arXiv</a></div>
+    <button type="button" class="theme" hidden aria-label="Dark mode" aria-pressed="false"><svg class="icon moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 14.6A9 9 0 0 1 9.4 3.5a9 9 0 1 0 11 11.1Z"/></svg><svg class="icon sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+  </header>
+  <main id="main" class="wrap">
+    <header class="page-heading">
+      <h1>Research</h1>
+      <p>I study how to translate legal rules into software, test where AI safeguards fail, and give auditors evidence they can verify.</p>
+    </header>
+    <div class="catalog">
+      <nav class="contents" aria-label="Research index">
+        <a href="#runtimetickets">RuntimeTickets</a>
+        <a href="#rsi-lawc">RSI-LawC</a>
+        <a href="#realguinoise">RealGUINoise</a>
+        <a href="#coj">Chain-of-Jailbreak</a>
+        <a href="#mmsafeaware">MMSafeAware</a>
+        <a href="#current">Ongoing work</a>
+      </nav>
+      <div class="chapters">
+        <article id="runtimetickets" class="study">
+          <div class="study-text">
+            <p class="venue">Preprint <span>2026</span></p>
+            <h2>RuntimeTickets: Source-Grounded Security Obligations for Agent Skills</h2>
+            <p class="authors"><strong>Kuiyi Gao</strong>, Xue Liu, Bowei He</p>
+            <p>I designed a protocol that checks each outgoing action against the user’s task and the skill’s source. A separate auditor can reconstruct each decision from the record. In tests on 60 skill pairs across three unmodified agent frameworks, RuntimeTickets blocked every injected send and allowed every benign run.</p>
+            <div class="links"><a href="https://arxiv.org/abs/2611.03772">arXiv<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+            <details><summary>View example</summary>
         <figure class="figure narrow figure-frame">
-          <img class="card" src="figs/flow-runtimetickets.png" alt="A runtime check allows the send the task asked for and blocks a hidden extra send of user data; every decision is recorded for audit." loading="lazy" width="680" height="396">
-        </figure>
-      </section>
-      <section class="detail" id="realguinoise">
-        <h2>RealGUINoise: GUI-Agent Robustness under Real-World Interface Noise</h2>
-        <p class="meta">Under review, co-first author; with Prof. Wenxuan Wang (Renmin University of China).</p>
-        <ul class="bul">
-          <li><strong>Constructed</strong> benchmark data and <strong>built</strong> the LLM-judge pipeline, which agrees with human labels in over 94% of cases.</li>
-          <li><strong>Ran</strong> the main experiments on 207 web, desktop, and mobile tasks with 42 interface-noise types: across 7 agent frameworks, noise lowered task success by 32.9% and safety by 14.8% (mean relative drop).</li>
-        </ul>
-        <div class="overview-links"><a href="https://arxiv.org/abs/2609.38184">arXiv</a></div>
+                  <img class="card" src="figs/flow-runtimetickets.png" alt="A runtime check allows the send the task asked for and blocks a hidden extra send of user data; every decision is recorded for audit." loading="lazy" width="680" height="396">
+                </figure></details>
+          </div>
+        </article>
+        <article id="rsi-lawc" class="study">
+          <div class="study-text">
+            <p class="venue">In preparation <span>2026</span></p>
+            <h2>RSI-LawC: Compiling Law into Executable Enforcement for Agents That Rewrite Themselves</h2>
+            <p class="authors"><strong>Kuiyi Gao</strong></p>
+            <p>I built a compiler that translates selected provisions from the EU, China, and U.S. states into checks on changes to the software that runs an agent. I’m studying how to detect changes that weaken safeguards, where data can move, and what evidence a reviewer would need to trace responsibility for a decision.</p>
+
+
+          </div>
+        </article>
+        <article id="realguinoise" class="study">
+          <div class="study-text">
+            <p class="venue">Preprint <span>2026</span></p>
+            <h2>RealGUINoise: An Interactive Cross-Platform Benchmark for GUI Agent Robustness under Real-World Interface Noise</h2>
+            <p class="authors">Yongjiang Wu*, Junyuan Zhang*, Ada Chen*, <strong>Kuiyi Gao</strong>*, Wenxuan Wang <span class="equal">* Equal contribution</span></p>
+            <p>I helped build an interactive benchmark covering 207 tasks on web, desktop, and mobile interfaces, with 42 types of noise. I ran the main experiments and developed an automated judge that agreed with human annotators in over 94% of cases. Across seven frameworks, the mean relative drop was 32.9% for task success and 14.8% for safety.</p>
+            <div class="links"><a href="https://arxiv.org/abs/2609.38184">arXiv<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+            <details><summary>View example</summary>
         <figure class="figure narrow figure-frame">
-          <img class="card" src="figs/flow-realguinoise.png" alt="Task: find a white dress on Amazon. On the clean page the agent finishes; after an injected banner it is hijacked." loading="lazy" width="680" height="396">
-        </figure>
-      </section>
-      <section class="detail" id="coj">
-        <h2>Chain-of-Jailbreak: Jailbreaking Image Generation Models by Step-by-Step Editing</h2>
-        <p class="meta">Findings of ACL 2025, second author; with Prof. Wenxuan Wang and Dr. Zhaopeng Tu. Tencent AI Lab and CUHK.</p>
-        <ul class="bul">
-          <li><strong>Designed</strong> an attack that splits a refused request into harmless-looking editing steps; it bypassed four image generation services in over 60% of cases, versus 14% for other jailbreak methods.</li>
-          <li><strong>Built</strong> CoJ-Bench and the Think-Twice Prompting defense, which blocks over 95% of these attacks.</li>
-        </ul>
-        <div class="overview-links"><a href="https://aclanthology.org/2025.findings-acl.571/">Paper</a><a href="https://github.com/Jarviswang94/Chain-of-Jailbreak">Code and data</a></div>
+                  <img class="card" src="figs/flow-realguinoise.png" alt="Task: find a white dress on Amazon. On the clean page the agent finishes; after an injected banner it is hijacked." loading="lazy" width="680" height="396">
+                </figure></details>
+          </div>
+        </article>
+        <article id="coj" class="study">
+          <div class="study-text">
+            <p class="venue">Findings of ACL <span>2025</span></p>
+            <h2><span class="keep">Chain-of-Jailbreak</span> Attack for Image Generation Models via Step by Step Editing</h2>
+            <p class="authors">Wenxuan Wang, <strong>Kuiyi Gao</strong>, Youliang Yuan, Jen-tse Huang, Qiuzhi Liu, Shuai Wang, Wenxiang Jiao, Zhaopeng Tu</p>
+            <p>I designed a test that splits a refused request into a sequence of edits that look harmless in isolation. It bypassed safeguards in over 60% of the cases we tested. I built CoJ-Bench and worked on Think-Twice Prompting, a defense that considers the full edit history and blocked over 95% of these attacks in our evaluation.</p>
+            <div class="links"><a href="https://aclanthology.org/2025.findings-acl.571/">ACL Anthology<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a> <a href="https://github.com/Jarviswang94/Chain-of-Jailbreak">Code &amp; data<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+            <details><summary>View example and results</summary>
+        <figure class="figure narrow"><img src="figs/flow-chain-of-jailbreak.png" width="680" height="396" loading="lazy" alt="Example of an image request split across a sequence of edits."></figure>
         <figure class="figure result figure-frame">
-          <a href="figs/coj-figure3.png" aria-label="Open Chain-of-Jailbreak results by scenario"><img src="figs/coj-figure3.png" alt="Reported jailbreak success rates across scenarios and image-generation services." loading="lazy" width="1392" height="423"></a>
-          <figcaption>Reported jailbreak success rates by scenario and model.</figcaption>
-        </figure>
+                  <a href="figs/coj-figure3.png" aria-label="Open Chain-of-Jailbreak results by scenario"><img src="figs/coj-figure3.png" alt="Reported jailbreak success rates across scenarios and image-generation services." loading="lazy" width="1392" height="423"></a>
+                  <figcaption>Reported jailbreak success rates by scenario and model.</figcaption>
+                </figure>
         <figure class="figure narrow figure-frame">
-          <a href="figs/coj-figure4.png" aria-label="Open Chain-of-Jailbreak editing-step comparison"><img src="figs/coj-figure4.png" alt="Reported jailbreak success rates at different editing-step counts." loading="lazy" width="669" height="453"></a>
-          <figcaption>Reported success rates at different editing-step counts.</figcaption>
-        </figure>
-      </section>
-      <section class="detail" id="mmsafeaware">
-        <h2>MMSafeAware: A Benchmark for Multimodal Safety Awareness</h2>
-        <p class="meta">ACL 2025 Main, third author; with Prof. Wenxuan Wang and Dr. Zhaopeng Tu. Tencent AI Lab.</p>
-        <ul class="bul">
-          <li><strong>Constructed</strong> image-text pairs for the benchmark (1,500 pairs, 29 safety scenarios); on it, GPT-4V judged 36.1% of unsafe inputs safe and 59.9% of benign inputs unsafe.</li>
-          <li><strong>Ran</strong> vision-centric reasoning fine-tuning, one of the three mitigations the paper tests.</li>
-        </ul>
-        <div class="overview-links"><a href="https://aclanthology.org/2025.acl-long.832/">Paper</a><a href="https://github.com/Jarviswang94/MMSafetyAwareness">Code and data</a></div>
+                  <a href="figs/coj-figure4.png" aria-label="Open Chain-of-Jailbreak editing-step comparison"><img src="figs/coj-figure4.png" alt="Reported jailbreak success rates at different editing-step counts." loading="lazy" width="669" height="453"></a>
+                  <figcaption>Reported success rates at different editing-step counts.</figcaption>
+                </figure></details>
+          </div>
+        </article>
+        <article id="mmsafeaware" class="study">
+          <div class="study-text">
+            <p class="venue">ACL · Main conference <span>2025</span></p>
+            <h2>Can’t See the Forest for the Trees: Benchmarking Multimodal Safety Awareness for Multimodal LLMs</h2>
+            <p class="authors">Wenxuan Wang, Xiaoyuan Liu, <strong>Kuiyi Gao</strong>, Jen-tse Huang, Youliang Yuan, Pinjia He, Shuai Wang, Zhaopeng Tu</p>
+            <p>I built image–text examples for MMSafeAware, a benchmark of 1,500 pairs across 29 safety scenarios. On this benchmark, GPT-4V labeled 36.1% of unsafe inputs as safe and 59.9% of benign inputs as unsafe. I also ran fine-tuning experiments to test whether reasoning about visual details could reduce unnecessary refusals.</p>
+            <div class="links"><a href="https://aclanthology.org/2025.acl-long.832/">ACL Anthology<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a> <a href="https://github.com/Jarviswang94/MMSafetyAwareness">Code &amp; data<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+            <details><summary>View example and results</summary>
+        <figure class="figure narrow"><img src="figs/flow-mmsafeaware.png" width="680" height="396" loading="lazy" alt="Two image and caption pairs illustrate how context changes the safety decision."></figure>
         <figure class="figure result figure-frame">
-          <a href="figs/mmsafeaware-figure3.png" aria-label="Open MMSafeAware result figure"><img src="figs/mmsafeaware-figure3.png" alt="Reported model accuracy across unsafe and benign scenarios." loading="lazy" width="1392" height="621"></a>
-          <figcaption>Accuracy by scenario. The panels separate unsafe inputs from benign inputs.</figcaption>
-        </figure>
-        <details><summary>Benchmark coverage</summary><figure class="figure result figure-frame"><a href="figs/mmsafeaware-table1.png" aria-label="Open benchmark coverage table"><img src="figs/mmsafeaware-table1.png" alt="Comparison of safety benchmark input modalities and scenario coverage." loading="lazy" width="1377" height="750"></a><figcaption>Benchmark coverage across image and text safety scenarios.</figcaption></figure></details>
-      </section>
-      <section class="detail" id="current">
-        <h2>Current research</h2>
-        <h3>Verified Reward Budgets for Agent Reinforcement Learning with an LLM Judge</h3>
-        <p class="meta">Manuscript in preparation, first author.</p>
-        <h3>Long-Term Memory for Conversational LLM Agents</h3>
-        <p class="meta">In preparation, co-first author.</p>
-        <h3>Global AI Legislation Tracker</h3>
-        <p class="meta">Research infrastructure, in development.</p>
-        <p>A database of AI legislation in China, the EU, and the US from 193 primary sources, in which every statement about a statute, guideline, or court ruling cites the source line it rests on.</p>
-      </section>
-      <p class="back-link"><a href="index.html#papers">Back to home</a></p>
-    </main>
-  </div>
-  <footer id="contact"><div class="wrap"><p>Cory Kuiyi Gao</p><p><a href="mailto:kuiyigao@unc.edu">Email</a> and <a href="https://github.com/KuiyiGao">GitHub</a></p></div></footer>
+                  <a href="figs/mmsafeaware-figure3.png" aria-label="Open MMSafeAware result figure"><img src="figs/mmsafeaware-figure3.png" alt="Reported model accuracy across unsafe and benign scenarios." loading="lazy" width="1392" height="621"></a>
+                  <figcaption>Accuracy by scenario. The panels separate unsafe inputs from benign inputs.</figcaption>
+                </figure>
+        <figure class="figure result figure-frame"><a href="figs/mmsafeaware-table1.png" aria-label="Open benchmark coverage table"><img src="figs/mmsafeaware-table1.png" alt="Comparison of safety benchmark input modalities and scenario coverage." loading="lazy" width="1377" height="750"></a><figcaption>Benchmark coverage across image and text safety scenarios.</figcaption></figure></details>
+          </div>
+        </article>
+        <section id="current" class="study ongoing">
+          <h2>Ongoing work</h2>
+          <h3>Global AI legislation</h3>
+          <p>With Hui Zhou at the Institute of Law, Chinese Academy of Social Sciences, I lead the technical work on a database of AI legislation. I link provisions to their sources and identify what evidence would help someone assess compliance. I also annotate Chinese AI legislation with the MIT AI Risk Initiative.</p>
+          <h3>Verified reward budgets</h3>
+          <p>When should we pay for an independent check of an agent’s work instead of relying on a language model’s judgment? I paired model judgments with programmatic checks for 3,680 agent trajectories. In one airline customer service task, the model approved 53 of 100 failed trajectories. I’m studying how to allocate a limited budget for verification during training.</p>
+          <h3>Memory in conversational agents</h3>
+          <p>In Snigdha Chaturvedi’s lab at UNC, I study a subtle memory error. An assistant can remember a plan correctly yet fail to notice that it no longer applies, especially when nobody explicitly canceled it.</p>
+          <h3>Robustness in ECG age estimation</h3>
+          <p>In Jingping Nie’s NIcE X Lab at UNC, I tested how noise affects an ECG-based age model. In paired trials, training with added noise reduced error on noisy recordings without a measurable loss on clean recordings.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer id="contact" class="wrap">
+    <div><span>Kuiyi Gao</span> <a href="mailto:kuiyigao@unc.edu">kuiyigao@unc.edu</a> <a href="https://github.com/KuiyiGao">GitHub<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+    <div><time datetime="2026-12-20">Updated December 2026</time><a href="#top">Back to top<svg class="icon up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></div>
+  </footer>
 </body>
 </html>
